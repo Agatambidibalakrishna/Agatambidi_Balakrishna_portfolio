@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dr. Agatambidi Balakrishna | Agricultural Meteorology</title>
+<meta name="description" content="Portfolio of Dr. Agatambidi Balakrishna, agricultural meteorologist: climate variability, bias correction, crop-weather modelling and open-source climate software.">
+<style>
+  :root {
+    --ink: #1d2433;
+    --muted: #5b6475;
+    --accent: #1f6f5c;
+    --accent-2: #c8892b;
+    --bg: #f7f8f5;
+    --card: #ffffff;
+    --line: #e2e6dd;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    color: var(--ink);
+    background: var(--bg);
+    line-height: 1.6;
+  }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .wrap { max-width: 980px; margin: 0 auto; padding: 0 20px; }
+
+  nav {
+    position: sticky; top: 0; z-index: 10;
+    background: rgba(255,255,255,0.95);
+    border-bottom: 1px solid var(--line);
+    backdrop-filter: blur(6px);
+  }
+  nav .wrap { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; justify-content: space-between; padding-top: 10px; padding-bottom: 10px; }
+  nav .brand { font-weight: 700; color: var(--ink); }
+  nav ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 14px; font-size: 0.95rem; }
+  nav a { color: var(--muted); }
+
+  header.hero { padding: 64px 0 40px; background: linear-gradient(135deg, #e7f1ec 0%, #f7f8f5 60%); }
+  .hero-grid { display: flex; gap: 32px; align-items: center; flex-wrap: wrap; }
+  .avatar {
+    width: 120px; height: 120px; border-radius: 50%;
+    background: var(--accent); color: #fff;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 2.2rem; font-weight: 700; flex-shrink: 0;
+  }
+  .hero h1 { margin: 0 0 6px; font-size: 2.2rem; line-height: 1.2; }
+  .hero .tagline { margin: 0 0 14px; color: var(--accent); font-weight: 600; }
+  .hero .affil { margin: 0 0 16px; color: var(--muted); }
+  .links a {
+    display: inline-block; margin: 4px 8px 4px 0; padding: 6px 12px;
+    border: 1px solid var(--line); border-radius: 999px; background: #fff; font-size: 0.92rem;
+  }
+
+  section { padding: 40px 0; border-top: 1px solid var(--line); }
+  section:first-of-type { border-top: none; }
+  h2 { margin: 0 0 18px; font-size: 1.5rem; color: var(--accent); }
+  h3 { margin: 0 0 4px; font-size: 1.08rem; }
+  .card {
+    background: var(--card); border: 1px solid var(--line); border-radius: 12px;
+    padding: 20px 22px; margin-bottom: 16px;
+  }
+  .meta { color: var(--muted); font-size: 0.93rem; margin: 0 0 8px; }
+  ul.clean { margin: 8px 0 0; padding-left: 20px; }
+  ul.clean li { margin-bottom: 6px; }
+
+  .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 14px; margin-bottom: 8px; }
+  .stat { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 16px; text-align: center; }
+  .stat .num { font-size: 1.6rem; font-weight: 700; color: var(--accent); }
+  .stat .lbl { font-size: 0.85rem; color: var(--muted); }
+
+  .tags { display: flex; flex-wrap: wrap; gap: 8px; }
+  .tag { background: #eef4f1; color: var(--accent); padding: 4px 10px; border-radius: 6px; font-size: 0.88rem; }
+
+  .pub { margin-bottom: 14px; }
+  .pub .doi { font-size: 0.88rem; }
+  .badge { display: inline-block; font-size: 0.75rem; padding: 2px 8px; border-radius: 4px; background: #fbf1df; color: #8a5a12; margin-left: 6px; vertical-align: middle; }
+
+  .grid2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; }
+  footer { padding: 28px 0; color: var(--muted); font-size: 0.88rem; border-top: 1px solid var(--line); text-align: center; }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <span class="brand">A. Balakrishna</span>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#software">Software</a></li>
+      <li><a href="#publications">Publications</a></li>
+      <li><a href="#awards">Awards</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap hero-grid">
+    <div class="avatar" aria-hidden="true">AB</div>
+    <div>
+      <h1>Dr. Agatambidi Balakrishna</h1>
+      <p class="tagline">Agricultural Meteorologist | Climate Variability, Bias Correction, Crop-Weather Modelling</p>
+      <p class="affil">Research Associate, ICAR-Central Research Institute for Dryland Agriculture (CRIDA), Hyderabad</p>
+      <div class="links">
+        <a href="mailto:agatambidibalakrishna@gmail.com">Email</a>
+        <a href="https://orcid.org/0009-0003-2253-7570">ORCID</a>
+        <a href="https://scholar.google.com/">Google Scholar</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+
+<section id="about">
+  <h2>About</h2>
+  <div class="card">
+    <p>Agricultural meteorologist with a Ph.D. from Punjab Agricultural University and over seven years of research experience in climate variability, crop-weather relationships, climate-model bias correction and climate-change impact assessment on agriculture.</p>
+    <p>Author of seven publications (four in Springer journals), with several further manuscripts under review. Core developer of GridEarth, a Government of India registered software, and developer of the BRIT, METx and AMIGOS platforms at ICAR-CRIDA.</p>
+    <p>Seeks to apply this training to weather-based advisories, climate-risk assessment and adaptation research for natural rubber, across traditional and non-traditional growing regions.</p>
+  </div>
+  <h3>Research interests</h3>
+  <div class="tags" style="margin-top:10px">
+    <span class="tag">Statistical and ML bias correction</span>
+    <span class="tag">Diurnal temperature and thermal extremes</span>
+    <span class="tag">GCM downscaling and projections</span>
+    <span class="tag">Crop climate resilience</span>
+    <span class="tag">Climate adaptation in agriculture</span>
+    <span class="tag">Open-source agrometeorological software</span>
+    <span class="tag">AI and local LLM tools for climate data</span>
+  </div>
+</section>
+
+<section id="experience">
+  <h2>Experience</h2>
+
+  <div class="card">
+    <h3>Research Associate, ICAR-CRIDA, Hyderabad</h3>
+    <p class="meta">November 2025 to present | Project: Monsoon Mission III, Ministry of Earth Sciences (MoES)</p>
+    <ul class="clean">
+      <li>Developed GridEarth, BRIT, METx and AMIGOS, climate and agrometeorological analytics platforms for rainfall, trend and crop-weather assessment.</li>
+      <li>Applying statistical and machine-learning bias correction to GCM outputs, IMD gridded data and station observations, with emphasis on extreme temperature and rainfall.</li>
+      <li>Developing climate-data processing, visualisation, trend-analysis and automated-workflow tools used across multiple districts of India.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h3>Senior Research Fellow, ICAR-CRIDA, Hyderabad</h3>
+    <p class="meta">May 2025 to October 2025 | Project: Atlas of Climate Adaptation in South Asian Agriculture (ACASA)</p>
+    <ul class="clean">
+      <li>Core software developer of GridEarth, an open-source geospatial climate-intelligence software released through the AICRPAM network.</li>
+      <li>Designed a global climate-data extraction tool (copyright and scientific publication in process).</li>
+      <li>Applied bias-correction and downscaling techniques to GCM data.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h3>Doctoral Research Scholar (UGC-NFST Fellow), PAU, Ludhiana</h3>
+    <p class="meta">Department of Climate Change and Agricultural Meteorology | Until January 2025 | Supervisor: Dr. Prabhjyot Kaur Sidhu</p>
+    <ul class="clean">
+      <li>Evaluated statistical bias-correction techniques for CSIRO-Mk3-6-0 rainfall and temperature, and the robustness of IMD gridded data, for Punjab.</li>
+      <li>Analysed seven decades of observed and projected (to 2095) temperature, diurnal range, rainfall, dry spells and solar radiation across multiple scenarios.</li>
+      <li>Contributed to defining and validating meteorological limits for high wheat yield in Punjab.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h3>Summer Intern, Indian Institute of Tropical Meteorology (IITM), Pune</h3>
+    <p class="meta">2019 | Mentor: Dr. Somnath Mahapatra, Scientist F</p>
+    <p>Application of meteorological data in agriculture, with emphasis on Visakhapatnam District, Andhra Pradesh.</p>
+  </div>
+</section>
+
+<section id="education">
+  <h2>Education</h2>
+  <div class="grid2">
+    <div class="card">
+      <h3>Ph.D., Agricultural Meteorology</h3>
+      <p class="meta">Punjab Agricultural University, Ludhiana | January 2025</p>
+      <p>Thesis: Evaluation of bias correction techniques in simulated meteorological data by climate models and time trend analysis of climate change in Punjab.</p>
+    </div>
+    <div class="card">
+      <h3>M.Sc. (Agriculture), Agrometeorology</h3>
+      <p class="meta">Sam Higginbottom University of Agriculture, Technology and Sciences, Prayagraj | 2020</p>
+      <p>Thesis: Assessment of climate change impact on wheat crop using MarkSim GCM in Prayagraj, Uttar Pradesh.</p>
+    </div>
+    <div class="card">
+      <h3>B.Sc. (Agriculture)</h3>
+      <p class="meta">Bhagwant University, Ajmer, Rajasthan | 2017</p>
+    </div>
+  </div>
+</section>
+
+<section id="software">
+  <h2>Software and Platforms</h2>
+  <div class="card">
+    <h3>GridEarth</h3>
+    <p class="meta">Standalone GUI software for handling, visualising and analysing gridded datasets (NetCDF, GeoTIFF, GRIB, GRD) | Open source | Core developer</p>
+    <p>Registered with the Copyright Office, Government of India (Certificate No. SW-2025022144). Reported usage: 22,991 visitors and 474 downloads (360 server and 114 Google downloads).</p>
+    <p><a href="http://gridearth-aicrpam.in">gridearth-aicrpam.in</a></p>
+  </div>
+  <div class="card">
+    <h3>BRIT (Bharat Rainfall Intelligence Tool)</h3>
+    <p class="meta">Web-based climate-analytics platform</p>
+    <p>Integrates IMD rainfall data (1951 to 2025), GIS visualisation, ENSO/IOD teleconnection analysis, trend assessment and automated reporting. Copyright application in process.</p>
+  </div>
+  <div class="card">
+    <h3>METx (Meteorological Data Explorer)</h3>
+    <p class="meta">Desktop climate-data analytics platform</p>
+    <p>Climate statistics, Mann-Kendall (including seasonal and modified) trend tests, Theil-Sen slope, climate projections, GIS visualisation, interactive dashboards, automated reports, and an AI copilot using local LLMs with retrieval-augmented generation (RAG). Copyright application in process.</p>
+  </div>
+  <div class="card">
+    <h3>AMIGOS (Agricultural Meteorology Information for Crop Growth and Optimal Scheduling)</h3>
+    <p class="meta">Agricultural decision-support system | Under development</p>
+    <p>ET0 estimation, soil-water balance, crop-weather calendars, pest and disease risk assessment, and agro-advisory generation.</p>
+  </div>
+</section>
+
+<section id="publications">
+  <h2>Publications</h2>
+
+  <h3 style="margin-bottom:12px">Published</h3>
+  <div class="card">
+    <div class="pub">
+      <strong>Balakrishna A</strong>, Prabhjyot-Kaur, Sandhu S S and Kaur S (2025). An assessment of the statistical bias correction techniques for CSIRO-Mk 3-6-0 model rainfall and temperature in Punjab, India. <em>Theoretical and Applied Climatology</em> 156: 388. <span class="doi"><a href="https://doi.org/10.1007/s00704-025-05613-w">doi:10.1007/s00704-025-05613-w</a></span>
+    </div>
+    <div class="pub">
+      <strong>Balakrishna A</strong>, Prabhjyot-Kaur, Kaur and Sandhu (2025). Evaluating the robustness of IMD gridded data of temperature and rainfall with/without statistical bias correction techniques. <em>Arabian Journal of Geosciences</em>. <span class="doi"><a href="https://doi.org/10.1007/s12517-025-12303-4">doi:10.1007/s12517-025-12303-4</a></span>
+    </div>
+    <div class="pub">
+      <strong>Balakrishna A</strong>, Prabhjyot-Kaur, Kaur and Sandhu (2025). Multi-decadal annual and seasonal temperature variability from 1951 to 2095 over Indian Punjab: a non-parametric statistical approach. <em>Bulletin of Atmospheric Science and Technology</em> 6(1): 26. <span class="doi"><a href="https://doi.org/10.1007/s42865-025-00113-1">doi:10.1007/s42865-025-00113-1</a></span>
+    </div>
+    <div class="pub">
+      <strong>Balakrishna A</strong>, Prabhjyot-Kaur, Kaur and Sandhu (2026). Observed (1901 to 2020) and projected (2025 to 2095) changes in dry spells and rainfall extremes under irrigation-induced heterogeneity in Punjab, India. <em>Theoretical and Applied Climatology</em>. <span class="doi"><a href="https://doi.org/10.1007/s00704-026-06264-1">doi:10.1007/s00704-026-06264-1</a></span>
+    </div>
+    <div class="pub">
+      Prabhjyot-Kaur, Kaur J, <strong>Bala Krishna A</strong> and Sandhu S S (2024). Defining and validating limits of meteorological parameters for high yield of wheat in Punjab, India. <em>AMA</em> 5(3): 2844. <span class="doi"><a href="https://doi.org/10.54517/ama.v5i3.2844">doi:10.54517/ama.v5i3.2844</a></span>
+    </div>
+    <div class="pub">
+      <strong>Balakrishna A</strong>, Satyendra N and Mishra E (2023). Assessment of climate change impact on wheat crop using MarkSim GCM in Prayagraj, Uttar Pradesh, India. <em>Bulletin of IMSP</em> (special issue) 19: 4-6.
+    </div>
+    <div class="pub">
+      <strong>Balakrishna A</strong> and Satyendra N (2020). Simulating the impacts of climate change on wheat (<em>Triticum aestivum</em> L.) crop in Prayagraj of Uttar Pradesh, India using the CERES-Wheat model. <em>International Journal of Disaster Recovery and Business Continuity</em> 11(3): 3335-3347.
+    </div>
+  </div>
+
+  <h3 style="margin-bottom:12px">Under review and submitted</h3>
+  <div class="card">
+    <div class="pub">
+      <strong>Balakrishna A</strong> and Prabhjyot-Kaur (2025). Temporal dynamics of diurnal temperature in Indian Punjab from 1951 to 2095: a robust non-parametric approach. <em>Mausam</em>. <span class="badge">Accepted</span>
+    </div>
+    <div class="pub">
+      <strong>Balakrishna A</strong> and Prabhjyot-Kaur (2025). A comprehensive statistical analysis of rainfall trends in Indian Punjab: past to future. <em>International Journal of Environmental Research</em>. <span class="badge">Under review</span>
+    </div>
+    <div class="pub">
+      <strong>Balakrishna A</strong> and Prabhjyot-Kaur (2026). Bias correction of climate model data: theoretical foundations, methodological advances, and emerging challenges for climate impact assessment. <em>Theoretical and Applied Climatology</em>. <span class="badge">Under review</span>
+    </div>
+    <div class="pub">
+      <strong>Balakrishna A</strong>, Prabhjyot-Kaur and Sandhu (2026). Projected solar radiation trends and implications for irrigation water demand in Punjab, India (2025 to 2095): a multi-location, multi-scenario analysis using the CSIRO-Mk3-6-0 climate model. <em>Journal of Environmental Sustainability</em>. <span class="badge">Under review</span>
+    </div>
+    <div class="pub">
+      <strong>Balakrishna A</strong> and Prabhjyot-Kaur (2026). Shift from water to nocturnal heat stress threatens wheat systems under climate change: a case study in Punjab, India. <em>Theoretical and Applied Climatology</em>. <span class="badge">Under review</span>
+    </div>
+    <div class="pub">
+      Subba Rao A V M, <strong>Balakrishna A*</strong>, Sarath Chandran M A, Paschapur N S, Jose D, Manikandan N and Bal S K (2026). Bias correcting climate change simulations for climate-risk assessment: a full-length critical review of advances, limits and future directions. <em>Survey of Geophysics</em>. <span class="badge">Submitted (corresponding author)</span>
+    </div>
+  </div>
+</section>
+
+<section id="awards">
+  <h2>Awards and Fellowships</h2>
+  <div class="card">
+    <ul class="clean">
+      <li><strong>UGC-NFST Fellowship (Ph.D.)</strong>, National Fellowship for Higher Education of ST Students, Ministry of Tribal Affairs, Government of India (Award No. 202324-NFST-AND-00580).</li>
+      <li><strong>Best Oral Presentation Award</strong>, National Conference on "Reimagining Agriculture in India: The Role of Oilseeds and Pulses in Economic Growth", PAU, Ludhiana (25 February 2025).</li>
+      <li><strong>Best Paper Award</strong> (Prof. B. V. Ramana Rao Best Paper Award in Agricultural Meteorology), AAM Society, Gujarat.</li>
+    </ul>
+  </div>
+</section>
+
+<section id="skills">
+  <h2>Core Competencies</h2>
+  <div class="grid2">
+    <div class="card">
+      <h3>Climate variability and trends</h3>
+      <p>Rainfall and temperature analysis (1901 to 2095) using Mann-Kendall, seasonal and modified Mann-Kendall tests and Theil-Sen slope; ENSO/IOD teleconnections; dry-spell and extreme-event analysis.</p>
+    </div>
+    <div class="card">
+      <h3>Bias correction and downscaling</h3>
+      <p>Statistical and machine-learning correction of GCM outputs, IMD gridded data and station observations for extreme temperature and rainfall.</p>
+    </div>
+    <div class="card">
+      <h3>Crop-weather modelling</h3>
+      <p>CERES-Wheat and MarkSim simulations; weather limits for high yield; climate-change impact on crop performance.</p>
+    </div>
+    <div class="card">
+      <h3>Weather-based decision support</h3>
+      <p>ET0 estimation, soil-water balance, crop-weather calendars, pest and disease risk assessment, agro-advisory generation.</p>
+    </div>
+    <div class="card">
+      <h3>Geospatial and data tools</h3>
+      <p>Python, R, FORTRAN (basic); ArcGIS, QGIS, GDAL, Rasterio, NetCDF4, Pandas, Scikit-learn, Matplotlib; NetCDF, GeoTIFF, GRIB and GRD formats.</p>
+    </div>
+    <div class="card">
+      <h3>Software and AI</h3>
+      <p>Full-stack Python application design, dashboards, automated reporting, GitHub; local LLM/SLM with RAG for climate-data interpretation.</p>
+    </div>
+  </div>
+</section>
+
+<section id="training">
+  <h2>Selected Training</h2>
+  <div class="card">
+    <ul class="clean">
+      <li>IARI, New Delhi: Crop Simulation Modelling (2019)</li>
+      <li>SKUAST, Kashmir: Crop Simulation Modelling (2020)</li>
+      <li>ISRO: Space-based Agriculture Applications (2021)</li>
+      <li>ECMWF MOOC: Machine Learning in Weather and Climate (2023)</li>
+      <li>PRSC, Ludhiana: Winter School in Geospatial Science (November to December 2024)</li>
+      <li>NIT Rourkela: Hydrological Modelling using Climate Change Data (2025)</li>
+    </ul>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <div class="card">
+    <p>Open to collaboration on weather-based advisories, climate-risk assessment and adaptation research.</p>
+    <p><strong>Email:</strong> <a href="mailto:agatambidibalakrishna@gmail.com">agatambidibalakrishna@gmail.com</a><br>
+    <strong>ORCID:</strong> <a href="https://orcid.org/0009-0003-2253-7570">0009-0003-2253-7570</a></p>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">Dr. Agatambidi Balakrishna | ICAR-CRIDA, Hyderabad</div>
+</footer>
+
+</body>
+</html>
