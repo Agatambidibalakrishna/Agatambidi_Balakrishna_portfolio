@@ -80,6 +80,51 @@
   .badge { display: inline-block; font-size: 0.75rem; padding: 2px 8px; border-radius: 4px; background: #fbf1df; color: #8a5a12; margin-left: 6px; vertical-align: middle; }
 
   .grid2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; }
+  /* ---------- Animations ---------- */
+  @keyframes gradientShift {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+  }
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(18px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  @keyframes floatIn {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-6px); }
+  }
+  @keyframes pulseRing {
+    0% { box-shadow: 0 0 0 0 rgba(31,111,92,0.35); }
+    70% { box-shadow: 0 0 0 14px rgba(31,111,92,0); }
+    100% { box-shadow: 0 0 0 0 rgba(31,111,92,0); }
+  }
+  header.hero {
+    background: linear-gradient(120deg, #e7f1ec, #f7f8f5, #f6ecdc, #e7f1ec);
+    background-size: 300% 300%;
+    animation: gradientShift 14s ease infinite;
+  }
+  .hero-grid > * { animation: fadeUp 0.8s ease both; }
+  .hero-grid > .avatar { animation: fadeUp 0.8s ease both, pulseRing 2.8s ease-out infinite; }
+  .hero h1 { animation: fadeUp 0.9s 0.1s ease both; }
+  .hero .tagline { animation: fadeUp 0.9s 0.2s ease both; }
+  .hero .affil { animation: fadeUp 0.9s 0.3s ease both; }
+  .hero .links { animation: fadeUp 0.9s 0.4s ease both; }
+  .links a { transition: transform 0.2s ease, background 0.2s ease; }
+  .links a:hover { transform: translateY(-2px); background: #eef4f1; text-decoration: none; }
+  .card { transition: transform 0.25s ease, box-shadow 0.25s ease; }
+  .card:hover { transform: translateY(-3px); box-shadow: 0 10px 24px rgba(29,36,51,0.08); }
+  .tag { transition: background 0.2s ease, transform 0.2s ease; }
+  .tag:hover { background: #d9ebe3; transform: scale(1.05); }
+  nav a { transition: color 0.2s ease; }
+  nav a:hover { color: var(--accent); text-decoration: none; }
+  .reveal { opacity: 0; transform: translateY(24px); transition: opacity 0.7s ease, transform 0.7s ease; }
+  .reveal.in-view { opacity: 1; transform: translateY(0); }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation: none !important; transition: none !important; }
+    .reveal { opacity: 1; transform: none; }
+  }
+
   footer { padding: 28px 0; color: var(--muted); font-size: 0.88rem; border-top: 1px solid var(--line); text-align: center; }
 </style>
 </head>
@@ -123,7 +168,7 @@
   <h2>About</h2>
   <div class="card">
     <p>Agricultural meteorologist with a Ph.D. from Punjab Agricultural University and over seven years of research experience in climate variability, crop-weather relationships, climate-model bias correction and climate-change impact assessment on agriculture.</p>
-    <p>Author of seven publications (four in Springer journals), with several further manuscripts under review. Core developer of GridEarth, a Government of India registered software, and developer of the BRIT, METx and AMIGOS platforms at ICAR-CRIDA.</p>
+    <p>Author of seven publications (four in Springer journals), with several further manuscripts under review. Core developer of GridEarth, a Government of India registered software, and developer of the BRIT and METx platforms at ICAR-CRIDA.</p>
     <p>Seeks to apply this training to weather-based advisories, climate-risk assessment and adaptation research for natural rubber, across traditional and non-traditional growing regions.</p>
   </div>
   <h3>Research interests</h3>
@@ -145,7 +190,7 @@
     <h3>Research Associate, ICAR-CRIDA, Hyderabad</h3>
     <p class="meta">November 2025 to present | Project: Monsoon Mission III, Ministry of Earth Sciences (MoES)</p>
     <ul class="clean">
-      <li>Developed GridEarth, BRIT, METx and AMIGOS, climate and agrometeorological analytics platforms for rainfall, trend and crop-weather assessment.</li>
+      <li>Developed GridEarth, BRIT and METx, climate and agrometeorological analytics platforms for rainfall, trend and crop-weather assessment.</li>
       <li>Applying statistical and machine-learning bias correction to GCM outputs, IMD gridded data and station observations, with emphasis on extreme temperature and rainfall.</li>
       <li>Developing climate-data processing, visualisation, trend-analysis and automated-workflow tools used across multiple districts of India.</li>
     </ul>
@@ -216,12 +261,7 @@
     <p class="meta">Desktop climate-data analytics platform</p>
     <p>Climate statistics, Mann-Kendall (including seasonal and modified) trend tests, Theil-Sen slope, climate projections, GIS visualisation, interactive dashboards, automated reports, and an AI copilot using local LLMs with retrieval-augmented generation (RAG). Copyright application in process.</p>
   </div>
-  <div class="card">
-    <h3>AMIGOS (Agricultural Meteorology Information for Crop Growth and Optimal Scheduling)</h3>
-    <p class="meta">Agricultural decision-support system | Under development</p>
-    <p>ET0 estimation, soil-water balance, crop-weather calendars, pest and disease risk assessment, and agro-advisory generation.</p>
-  </div>
-</section>
+  </section>
 
 <section id="publications">
   <h2>Publications</h2>
@@ -301,10 +341,6 @@
       <p>CERES-Wheat and MarkSim simulations; weather limits for high yield; climate-change impact on crop performance.</p>
     </div>
     <div class="card">
-      <h3>Weather-based decision support</h3>
-      <p>ET0 estimation, soil-water balance, crop-weather calendars, pest and disease risk assessment, agro-advisory generation.</p>
-    </div>
-    <div class="card">
       <h3>Geospatial and data tools</h3>
       <p>Python, R, FORTRAN (basic); ArcGIS, QGIS, GDAL, Rasterio, NetCDF4, Pandas, Scikit-learn, Matplotlib; NetCDF, GeoTIFF, GRIB and GRD formats.</p>
     </div>
@@ -343,6 +379,27 @@
 <footer>
   <div class="wrap">Dr. Agatambidi Balakrishna | ICAR-CRIDA, Hyderabad</div>
 </footer>
+
+<script>
+  // Scroll-reveal: fade sections and cards in as they enter the viewport
+  (function () {
+    var targets = document.querySelectorAll('main section, main .card');
+    if (!('IntersectionObserver' in window)) {
+      targets.forEach(function (el) { el.classList.add('in-view'); });
+      return;
+    }
+    targets.forEach(function (el) { el.classList.add('reveal'); });
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('in-view');
+          io.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12 });
+    targets.forEach(function (el) { io.observe(el); });
+  })();
+</script>
 
 </body>
 </html>
